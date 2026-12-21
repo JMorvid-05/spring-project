@@ -1,2 +1,2 @@
-# spring-project
-First steps in Spring Environment
+# springai-project
+First steps in Spring AI Environment
